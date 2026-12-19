@@ -1,0 +1,81 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 4738 >>
+stream
+BT /F2 20 Tf 0.050 0.100 0.220 rg 48.0 744.0 Td (SHIKHA PARIHAR) Tj ET
+BT /F1 10 Tf 0.040 0.380 0.650 rg 48.0 727.0 Td (Final-Year Computer Science Engineering Student | Aspiring Software Analyst & Software Developer) Tj ET
+BT /F1 8.8 Tf 0.280 0.340 0.420 rg 48.0 713.0 Td (Email: 2k23.cs2312840@gmail.com  |  GitHub: github.com/Shikhaparihar23  |  LinkedIn: linkedin.com/in/shikha-parihar-23psit) Tj ET
+1.2 w 0.050 0.100 0.220 RG 48.0 705.0 m 564.0 705.0 l S
+BT /F2 10.5 Tf 0.040 0.350 0.620 rg 48.0 691.0 Td (CAREER OBJECTIVE) Tj ET
+0.8 w 0.050 0.450 0.750 RG 48.0 686.0 m 564.0 686.0 l S
+BT /F1 9.5 Tf 0.160 0.200 0.280 rg 48.0 672.0 Td (Final-year BTech Computer Science and Engineering student \(Class of 2027\) at Pranveer Singh) Tj ET
+BT /F1 9.5 Tf 0.160 0.200 0.280 rg 48.0 659.0 Td (Institute of Technology, Kanpur \(AKTU\) with 80% aggregate till 6th semester. Seeking entry-level) Tj ET
+BT /F1 9.5 Tf 0.160 0.200 0.280 rg 48.0 646.0 Td (Software Analyst, Software Developer, Python Developer, or Entry-Level Software Engineer roles) Tj ET
+BT /F1 9.5 Tf 0.160 0.200 0.280 rg 48.0 633.0 Td (to apply strong CS fundamentals, Python, and analytical problem-solving skills.) Tj ET
+BT /F2 10.5 Tf 0.040 0.350 0.620 rg 48.0 606.0 Td (EDUCATION) Tj ET
+0.8 w 0.050 0.450 0.750 RG 48.0 601.0 m 564.0 601.0 l S
+BT /F2 9.5 Tf 0.070 0.110 0.190 rg 48.0 587.0 Td (BTech in Computer Science and Engineering \(CSE\) - Pranveer Singh Institute of Technology, Kanpur \(AKTU\)) Tj ET
+BT /F1 9 Tf 0.280 0.340 0.420 rg 58.0 574.5 Td (2023 - 2027  |  80% till 6th semester) Tj ET
+BT /F2 9.5 Tf 0.070 0.110 0.190 rg 48.0 560.5 Td (Class XII - B.K.D Aldrich Public, CBSE) Tj ET
+BT /F1 9 Tf 0.280 0.340 0.420 rg 58.0 548.0 Td (2022 - 2023  |  70%) Tj ET
+BT /F2 9.5 Tf 0.070 0.110 0.190 rg 48.0 534.0 Td (Class X - B.K.D Aldrich Public, CBSE) Tj ET
+BT /F1 9 Tf 0.280 0.340 0.420 rg 58.0 521.5 Td (2021 - 2022  |  76.5%) Tj ET
+BT /F2 10.5 Tf 0.040 0.350 0.620 rg 48.0 493.5 Td (TECHNICAL SKILLS) Tj ET
+0.8 w 0.050 0.450 0.750 RG 48.0 488.5 m 564.0 488.5 l S
+BT /F1 9.3 Tf 0.120 0.160 0.230 rg 48.0 474.5 Td (Programming Languages: Python, C++) Tj ET
+BT /F1 9.3 Tf 0.120 0.160 0.230 rg 48.0 461.0 Td (Web Technologies: HTML5, CSS3, JavaScript) Tj ET
+BT /F1 9.3 Tf 0.120 0.160 0.230 rg 48.0 447.5 Td (Database: SQL, MySQL, MongoDB \(Basic\)) Tj ET
+BT /F1 9.3 Tf 0.120 0.160 0.230 rg 48.0 434.0 Td (Core Computer Science: Data Structures and Algorithms, OOP, DBMS, Operating Systems) Tj ET
+BT /F1 9.3 Tf 0.120 0.160 0.230 rg 48.0 420.5 Td (Tools: Git, GitHub, VS Code) Tj ET
+BT /F1 9.3 Tf 0.120 0.160 0.230 rg 48.0 407.0 Td (AI / ML: Machine Learning, OpenCV, YOLO, Streamlit) Tj ET
+BT /F2 10.5 Tf 0.040 0.350 0.620 rg 48.0 379.5 Td (PROJECTS) Tj ET
+0.8 w 0.050 0.450 0.750 RG 48.0 374.5 m 564.0 374.5 l S
+BT /F2 9.5 Tf 0.070 0.110 0.190 rg 48.0 360.5 Td (AI-Driven Real-Time Crime Detection System  |  Python, OpenCV, YOLO, Streamlit  \(Ongoing\)) Tj ET
+BT /F1 9.2 Tf 0.160 0.200 0.280 rg 58.0 348.0 Td (Developing an AI-based system to detect suspicious activities from real-time video) Tj ET
+BT /F1 9.2 Tf 0.160 0.200 0.280 rg 58.0 335.5 Td (surveillance using computer vision and deep learning, with alerts for suspicious activities.) Tj ET
+BT /F2 9.5 Tf 0.070 0.110 0.190 rg 48.0 319.0 Td (Crime Prediction and Analysis  |  Python, Machine Learning, Decision Tree, Bagging Regressor) Tj ET
+BT /F1 9.2 Tf 0.160 0.200 0.280 rg 58.0 306.5 Td (Developed a machine learning model to analyze historical crime data, predict crime patterns) Tj ET
+BT /F1 9.2 Tf 0.160 0.200 0.280 rg 58.0 294.0 Td (and identify trends and high-risk areas.) Tj ET
+BT /F2 9.5 Tf 0.070 0.110 0.190 rg 48.0 277.5 Td (Virtual Assistant  |  HTML, CSS, JavaScript) Tj ET
+BT /F1 9.2 Tf 0.160 0.200 0.280 rg 58.0 265.0 Td (Developed a web-based virtual assistant that supports voice and text commands and provides) Tj ET
+BT /F1 9.2 Tf 0.160 0.200 0.280 rg 58.0 252.5 Td (real-time responses.) Tj ET
+BT /F2 10.5 Tf 0.040 0.350 0.620 rg 48.0 222.0 Td (CERTIFICATIONS AND TRAINING) Tj ET
+0.8 w 0.050 0.450 0.750 RG 48.0 217.0 m 564.0 217.0 l S
+BT /F1 9.2 Tf 0.160 0.200 0.280 rg 56.0 203.0 Td (-  Data Science with Python \(TalentNext\) - Wipro Limited \(Jul - Oct 2026 | Cert ID: TNext-) Tj ET
+BT /F1 9.2 Tf 0.160 0.200 0.280 rg 56.0 190.5 Td (SE-2026-DS_261910168\)) Tj ET
+BT /F1 9.2 Tf 0.160 0.200 0.280 rg 56.0 178.0 Td (-  Python Complete Course - Udemy) Tj ET
+BT /F1 9.2 Tf 0.160 0.200 0.280 rg 56.0 165.5 Td (-  AWS Cloud Practitioner Essentials - AWS) Tj ET
+BT /F1 9.2 Tf 0.160 0.200 0.280 rg 56.0 153.0 Td (-  AI & ML Technical Workshop - IEEE PSIT Robotics & Automation Society) Tj ET
+BT /F1 9.2 Tf 0.160 0.200 0.280 rg 56.0 140.5 Td (-  Mastering Figma AI for Modern UI/UX) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000327 00000 n 
+0000000402 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+5192
+%%EOF
